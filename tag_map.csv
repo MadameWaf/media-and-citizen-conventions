@@ -1,0 +1,120 @@
+tag,open_category,code
+Consensus des conventionnés,Deliberativeness,DE
+Diversité des points de vue,Deliberativeness,DE
+Débats internes,Deliberativeness,DE
+Mise en avant d'avis contre,Deliberativeness,DE
+Mise en avant de la conflictualité,Deliberativeness,DE
+Effet de la convention sur les participants,Deliberativeness,DP
+Encadrement de la convention,Deliberativeness,DP
+Mise en avant du caractère intense du travail de convention,Deliberativeness,DP
+Neutralité,Deliberativeness,DP
+Place de l'information,Deliberativeness,DP
+Procédures / Organisation,Deliberativeness,DP
+Temporalité de la convention,Deliberativeness,DP
+Tension organisation / point de vue participants,Deliberativeness,DP
+Avis externes sur la convention,Exogenous,EXO
+Contexte,Exogenous,EXO
+Coût économique de la convention,Exogenous,EXO
+Dénonciation de la politisation,Exogenous,EXO
+Enjeu politique,Exogenous,EXO
+Gilets Jaunes,Exogenous,EXO
+Institutions,Exogenous,EXO
+Intérêt international,Exogenous,EXO
+Médiatisation,Exogenous,EXO
+Pourquoi la convention ?,Exogenous,EXO
+Pression des militants,Exogenous,EXO
+Citoyens: diversité,Inclusiveness,INC
+Les conventionnés comme représentants,Inclusiveness,INC
+Procédure de sélection,Inclusiveness,INC
+Question de la légitimité de la convention,Inclusiveness,INC
+Représentativité,Inclusiveness,INC
+Représentativité / Diversité,Inclusiveness,INC
+Tirage au sort,Inclusiveness,INC
+"""esprit de justice sociale""",Issue-related,ISS
+Importance du sujet,Issue-related,ISS
+Lier social et écologie,Issue-related,ISS
+Mesures: réforme constitutionnelle,Issue-related,ISS
+Mesures: énergie,Issue-related,ISS
+Mise en avant des enjeux,Issue-related,ISS
+Moyens envisagés,Issue-related,ISS
+Questions sociales,Issue-related,ISS
+Questions écologiques,Issue-related,ISS
+Sensibilité écologie,Issue-related,ISS
+Sujet de débat,Issue-related,ISS
+Aspiration des citoyens,Citizens' involvement,LAY
+Aspiration des citoyens: jeunes,Citizens' involvement,LAY
+Citation directe d'un citoyen,Citizens' involvement,LAY
+Citoyens,Citizens' involvement,LAY
+Désengagement citoyen,Citizens' involvement,LAY
+Engagement individuel,Citizens' involvement,LAY
+Incarnation,Citizens' involvement,LAY
+Mise en avant de l'engagement citoyen,Citizens' involvement,LAY
+Motivations des participants,Citizens' involvement,LAY
+Non-professionel de la politique,Citizens' involvement,LAY
+Nécessité de s'engager,Citizens' involvement,LAY
+Ressenti des citoyens,Citizens' involvement,LAY
+Volonté d'étre ambitieux,Citizens' involvement,LAY
+Critique de la representation,Exogenous: Novelty,NOV
+Différences avec les expériences précédentes,Exogenous: Novelty,NOV
+Démocratie contre populisme,Exogenous: Novelty,NOV
+Enjeu démocratique,Exogenous: Novelty,NOV
+Expériences locales,Exogenous: Novelty,NOV
+Importance de la convention,Exogenous: Novelty,NOV
+Inefficacite des innovations démocratiques,Exogenous: Novelty,NOV
+Initiative citoyenne,Exogenous: Novelty,NOV
+Innovation démocratique,Exogenous: Novelty,NOV
+Innovations démocratiques,Exogenous: Novelty,NOV
+Irlande,Exogenous: Novelty,NOV
+Lotocratie,Exogenous: Novelty,NOV
+Mettre en avant la convention,Exogenous: Novelty,NOV
+Mise en avant du caractère inédit / important,Exogenous: Novelty,NOV
+Rappel d'expériences precédentes,Exogenous: Novelty,NOV
+Renouveau democratique,Exogenous: Novelty,NOV
+Renouveler la représentation,Exogenous: Novelty,NOV
+Sondage délibératif,Exogenous: Novelty,NOV
+Engagement presidentiel,President,PF
+Intérêts du president,President,PF
+Mise en avant du président,President,PF
+Personnalités,Exogenous,PF
+Point de vue macroniste sur la convention,Exogenous,PF
+Tensions au sein de la majorité,Exogenous,PF
+Acceptabilité,Public influence,PI
+Attente du gouvernement,Public influence,PI
+Caractère vague du mandat citoyen,Public influence,PI
+Critique d'un manque d'ambition,Public influence,PI
+Denonciation d'un manque de prise en compte,Public influence,PI
+Ecoute,Public influence,PI
+Efficacité de la délibération,Public influence,PI
+Espoir de voir les choses changer,Public influence,PI
+Idée d'associer les citoyens à la décision,Public influence,PI
+Impact de leur contribution,Public influence,PI
+Inefficacité de la convention,Public influence,PI
+Inquiétude quant aux résultats,Public influence,PI
+Objectifs,Public influence,PI
+Parlement,Public influence,PI
+Position du gouvernement,Public influence,PI
+Prise en compte comme condion de reussite,Public influence,PI
+Propositions des conventionnés,Public influence,PI
+Rappel de l'engagement du gouvernement,Public influence,PI
+Rappel de l'objectif initial,Public influence,PI
+Remise de mesure,Public influence,PI
+Risque de déception citoyenne,Public influence,PI
+"Récit du ""sans-filtre""",Public influence,PI
+Référendum,Public influence,PI
+Résultats de la convention,Public influence,PI
+Réussite,Public influence,PI
+Convention comme communication,Exogenous: Valence,VAL
+Convention comme populisme,Exogenous: Valence,VAL
+Crainte d'instrumentalisation militante,Exogenous: Valence,VAL
+Crainte d'une perte de contrôle,Exogenous: Valence,VAL
+Craintes,Exogenous: Valence,VAL
+Critiques adressées / Doutes,Exogenous: Valence,VAL
+Défiance des citoyens,Exogenous: Valence,VAL
+Gauchisme,Exogenous: Valence,VAL
+Hostilité des élus ?,Exogenous: Valence,VAL
+Incertitude sur la manière d'interpréter la convention,Exogenous: Valence,VAL
+Le ver était-il dans le fruit ?,Exogenous: Valence,VAL
+Logique d'antagonisation,Exogenous: Valence,VAL
+Réussites de la convention,Exogenous: Valence,VAL
+Surprise,Exogenous: Valence,VAL
+Volonté de rassurer,Exogenous: Valence,VAL
