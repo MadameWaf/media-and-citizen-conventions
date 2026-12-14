@@ -90,7 +90,8 @@ pars <- make_segments(arts) |>
 log  <- log_step(log, "Non-empty paragraphs", arts, pars)
 
 conv_regex <- paste(c(convention_patterns,
-                      "conventions? citoyennes?", "conventionnel", "tire(e|s|es)? au sort", "\\b150\\b"),
+                      "conventions? citoyennes?", "\\b(la|cette|leur) convention\\b", "conventionnel", "conventionne",
+                      "tire(e|s|es)? au sort", "\\b150\\b", "\\bcese\\b"),
                     collapse = "|")
 boiler_regex <- paste0("^(lire aussi|voir aussi|a lire|retrouvez|abonnez|newsletter|cet article|",
                        "photo|credit|\\(c\\)|copyright|https?://)")

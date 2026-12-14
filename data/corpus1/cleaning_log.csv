@@ -1,0 +1,9 @@
+step,articles,paragraphs
+Parsed from Europresse,62,NA
+"After removing duplicates (same outlet + title + date, or same opening)",62,NA
+Outlets kept,62,NA
+Editions kept,62,NA
+Attributed to a convention,62,NA
+At least 0 words,62,NA
+Non-empty paragraphs,62,853
+Paragraphs to code (rules 5 and 7),62,835

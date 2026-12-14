@@ -17,7 +17,7 @@
 # Outputs: folder output/ (CSV tables)
 # Packages: readr, dplyr, tidyr, stringr, purrr
 # =============================================================================
-setwd("/Users/evamontford/Documents/Cours/MP_Media-and-Politics/methods_r")
+
 suppressPackageStartupMessages({
   library(readr); library(dplyr); library(tidyr); library(stringr); library(purrr)
 })
