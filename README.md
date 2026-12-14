@@ -5,6 +5,7 @@ Run every script with this folder as the working directory (RStudio: Session > S
 | Order | Script | What it does |
 |---|---|---|
 | 1 | `ca_media_methods.R` | Corpus 1: open coding (Taguette) → attributes, final codebook shares, human/Claude agreement |
+| 1b | `corpus1_01_clean_database.R` | Corpus 1: Europresse HTML (in `data/europresse_corpus1/`) → cleaned database and a blank manual coding sheet |
 | 2 | `corpus2_01_clean_database.R` | Corpus 2: Europresse HTML → cleaned database of articles and paragraphs, with a cleaning log |
 | 3 | `corpus2_02_systematic_coding.R` | Corpus 2: coding sheets, stratified blind reliability sample, checks, reliability (kappa, AC1, Krippendorff's alpha with bootstrap CI), reconciliation, analysis tables |
 
